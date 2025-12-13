@@ -1,0 +1,6 @@
+feat(auth): enhance authentication flows
+
+- add refresh token entity and persistence
+- implement refresh + revoke endpoints
+- add forgot/reset password and email confirmation endpoints
+- add basic 2FA enable/verify endpoints

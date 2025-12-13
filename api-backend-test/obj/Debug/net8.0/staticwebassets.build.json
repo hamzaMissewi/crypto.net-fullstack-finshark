@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "MzrVpzyXSsqaHbfwWK2OigdEQmzkfXqgqk1d69Vm4vE=",
+  "Source": "api-backend-test",
+  "BasePath": "_content/api-backend-test",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
